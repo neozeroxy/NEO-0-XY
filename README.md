@@ -1,4 +1,4 @@
-# [NEO-0-XY]
+# NEO-0-XY
 
 My learning journey in networking & security
 
@@ -14,5 +14,5 @@ My learning journey in networking & security
 
 
 
-## [enzeru]
+## enzeru
 Angels are real '_'
