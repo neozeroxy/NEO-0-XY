@@ -12,7 +12,3 @@ My learning journey in networking & security
 ## License
 [MIT](LICENSE)   
 
-
-
-## enzeru
-Angels are real '_'
